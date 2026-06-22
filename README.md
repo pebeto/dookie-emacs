@@ -1,6 +1,8 @@
 # dookie-emacs
 A color scheme inspired by Plan9's acme editor, but with a personal touch. Emacs port of [dookie.nvim](https://github.com/pebeto/dookie.nvim).
 
+![screenshot](screenshot.png)
+
 # Requirements
 - Emacs 26.1 or higher
 
